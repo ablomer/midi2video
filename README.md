@@ -42,8 +42,8 @@ A powerful Python program that converts MIDI files into beautiful piano roll lea
 ### Prerequisites
 
 1. **Python 3.7+**
-2. **FFmpeg** (for video encoding)
-3. **FluidSynth** (optional, for MIDI to audio conversion)
+3. **FFmpeg** (for video encoding)
+4. **FluidSynth** (optional, for MIDI to audio conversion)
 
 ### Install Dependencies
 
@@ -51,8 +51,11 @@ A powerful Python program that converts MIDI files into beautiful piano roll lea
 # Clone or download this repository
 cd midi2video
 
-# Install Python dependencies
-pip install -r requirements.txt
+# Create a virtual environment to install dependencies into, since most modern Linux distros don't allow installing Pip packages outside of one
+python -m venv venv
+
+# Install Python dependencies into the virtual environment
+./venv/bin/pip install -r requirements.txt
 
 # Install system dependencies (Ubuntu/Debian)
 sudo apt update
@@ -71,6 +74,9 @@ brew install ffmpeg fluidsynth
 ### Command Line Usage
 
 ```bash
+# Activate the virtual environment, if not done you need to use *(Virtual environment directory)*/bin/pip instead of python
+source venv/bin/activate
+
 # Basic conversion
 python midi2video.py your_song.mid
 
