@@ -58,6 +58,9 @@ pip install -r requirements.txt
 sudo apt update
 sudo apt install ffmpeg fluidsynth
 
+# Install system dependencies (Arch Linux and derivatives)
+sudo pacman -S ffmpeg fluidsynth
+
 # Install system dependencies (macOS with Homebrew)
 brew install ffmpeg fluidsynth
 
